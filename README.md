@@ -25,4 +25,4 @@ I build my own software products and work with businesses on selected developmen
 
 Open to selected client projects, freelance development and product partnerships alongside my own products.
 
-[Portfolio](https://manan-app-showcase.lovable.app/) · [LinkedIn](https://www.linkedin.com/in/abdul-manan-javaid-777082219/) · [Kaiwota](https://www.linkedin.com/company/kaiwota/)
+[Website](https://kaiwota.com/) · [LinkedIn](https://www.linkedin.com/in/abdul-manan-javaid-777082219/) · [Kaiwota on LinkedIn](https://www.linkedin.com/company/kaiwota/)
